@@ -1,0 +1,7 @@
+{
+  "name": "Luxe Estate - Inmobiliaria de Lujo",
+  "description": "Plataforma inmobiliaria moderna y elegante para la promoción y gestión de propiedades de lujo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
